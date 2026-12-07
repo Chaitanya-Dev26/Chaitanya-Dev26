@@ -20,17 +20,21 @@
       <stop offset="1" stop-color="#9fdcf0"/>
     </linearGradient>
     <clipPath id="frame"><rect width="1200" height="320" rx="18"/></clipPath>
+    <radialGradient id="coreGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#58d5f5" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#a371f7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="coreRing" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#58d5f5"/>
+      <stop offset="1" stop-color="#a371f7"/>
+    </linearGradient>
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
       .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
       .cursor { animation: blink 1.1s steps(1) infinite; }
       @keyframes blink { 50% { opacity: 0; } }
-      .log { opacity: 0; animation: log 7.5s ease-in-out infinite; }
-      .l2 { animation-delay: 1.5s; }
-      .l3 { animation-delay: 3s; }
-      @keyframes log { 0% { opacity: 0; transform: translateY(6px); } 8%, 70% { opacity: 1; transform: translateY(0); } 85%, 100% { opacity: 0; } }
       .pulse { animation: pulse 2.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
-      @keyframes pulse { 0%, 100% { opacity: .55; } 50% { opacity: 1; } }
+      @keyframes pulse { 0%, 100% { opacity: .5; } 50% { opacity: 1; } }
     </style>
   </defs>
 
@@ -48,45 +52,88 @@
   <text x="64" y="212" class="sans" font-size="26" font-weight="600" fill="#58d5f5">Full-Stack Developer</text>
   <text x="64" y="252" class="sans" font-size="18" fill="#8b949e">Interfaces that feel right. Systems that don’t fall over.</text>
 
-  <!-- right: live pipeline terminal -->
-  <g transform="translate(724 48)">
-    <rect width="420" height="224" rx="12" fill="#0d1117" fill-opacity="0.85" stroke="#30363d"/>
-    <circle cx="20" cy="20" r="5" fill="#ff5f57"/>
-    <circle cx="38" cy="20" r="5" fill="#febc2e"/>
-    <circle cx="56" cy="20" r="5" fill="#28c840"/>
-    <text x="210" y="25" text-anchor="middle" class="mono" font-size="13" fill="#6e7681">taskflow — pipeline</text>
-    <line x1="0" y1="40" x2="420" y2="40" stroke="#21262d"/>
-
-    <!-- connectors -->
-    <line x1="112" y1="88" x2="152" y2="88" stroke="#30363d" stroke-width="2"/>
-    <line x1="268" y1="88" x2="308" y2="88" stroke="#30363d" stroke-width="2"/>
-
-    <!-- nodes -->
-    <g class="mono" font-size="14" text-anchor="middle">
-      <rect x="20" y="66" width="92" height="44" rx="8" fill="#161b22" stroke="#58d5f5" stroke-opacity="0.7"/>
-      <text x="66" y="93" fill="#e6edf3">api</text>
-      <rect x="152" y="66" width="116" height="44" rx="8" fill="#161b22" stroke="#a371f7" stroke-opacity="0.7"/>
-      <text x="210" y="93" fill="#e6edf3">queue</text>
-      <rect x="308" y="66" width="92" height="44" rx="8" fill="#161b22" stroke="#3fb950" stroke-opacity="0.7"/>
-      <text x="354" y="93" fill="#e6edf3">worker</text>
+  <!-- right: tech orbit -->
+  <circle cx="950" cy="160" r="128" fill="none" stroke="#30363d" stroke-dasharray="3 7"/>
+  <g>
+    <animateTransform attributeName="transform" type="rotate" from="0 950 160" to="-360 950 160" dur="55s" repeatCount="indefinite"/>
+    <g transform="translate(950.0 32.0)">
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="55s" repeatCount="indefinite"/>
+        <rect x="-41.5" y="-14" width="83" height="28" rx="14" fill="#0d1117" stroke="#e6edf3" stroke-opacity="0.6"/>
+        <circle cx="-28.5" cy="0" r="3.5" fill="#e6edf3"/>
+        <text x="5" y="4.5" text-anchor="middle" class="mono" font-size="13" fill="#e6edf3">Next.js</text>
+      </g>
     </g>
-
-    <!-- flowing jobs -->
-    <circle cy="88" r="4" fill="#58d5f5">
-      <animate attributeName="cx" values="112;152" dur="1.2s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;0" dur="1.2s" repeatCount="indefinite"/>
-    </circle>
-    <circle cy="88" r="4" fill="#a371f7">
-      <animate attributeName="cx" values="268;308" dur="1.2s" begin="0.6s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;0" dur="1.2s" begin="0.6s" repeatCount="indefinite"/>
-    </circle>
-    <circle class="pulse" cx="390" cy="74" r="3.5" fill="#3fb950"/>
-
-    <!-- log -->
-    <g class="mono" font-size="13">
-      <text class="log" x="20" y="148"><tspan fill="#58d5f5">▶</tspan><tspan fill="#c9d1d9"> job 1042 claimed by worker-2</tspan></text>
-      <text class="log l2" x="20" y="172"><tspan fill="#d29922">↻</tspan><tspan fill="#c9d1d9"> worker-2 heartbeat lost, requeued</tspan></text>
-      <text class="log l3" x="20" y="196"><tspan fill="#3fb950">✓</tspan><tspan fill="#c9d1d9"> job 1042 done on worker-1</tspan><tspan fill="#6e7681">  0 lost</tspan></text>
+    <g transform="translate(1060.9 96.0)">
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="55s" repeatCount="indefinite"/>
+        <rect x="-37.5" y="-14" width="75" height="28" rx="14" fill="#0d1117" stroke="#ffd43b" stroke-opacity="0.6"/>
+        <circle cx="-24.5" cy="0" r="3.5" fill="#ffd43b"/>
+        <text x="5" y="4.5" text-anchor="middle" class="mono" font-size="13" fill="#e6edf3">Python</text>
+      </g>
+    </g>
+    <g transform="translate(1060.9 224.0)">
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="55s" repeatCount="indefinite"/>
+        <rect x="-54.0" y="-14" width="108" height="28" rx="14" fill="#0d1117" stroke="#79c0ff" stroke-opacity="0.6"/>
+        <circle cx="-41.0" cy="0" r="3.5" fill="#79c0ff"/>
+        <text x="5" y="4.5" text-anchor="middle" class="mono" font-size="13" fill="#e6edf3">PostgreSQL</text>
+      </g>
+    </g>
+    <g transform="translate(950.0 288.0)">
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="55s" repeatCount="indefinite"/>
+        <rect x="-33.5" y="-14" width="67" height="28" rx="14" fill="#0d1117" stroke="#ff6b5f" stroke-opacity="0.6"/>
+        <circle cx="-20.5" cy="0" r="3.5" fill="#ff6b5f"/>
+        <text x="5" y="4.5" text-anchor="middle" class="mono" font-size="13" fill="#e6edf3">Redis</text>
+      </g>
+    </g>
+    <g transform="translate(839.1 224.0)">
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="55s" repeatCount="indefinite"/>
+        <rect x="-46.0" y="-14" width="92" height="28" rx="14" fill="#0d1117" stroke="#c9d1d9" stroke-opacity="0.6"/>
+        <circle cx="-33.0" cy="0" r="3.5" fill="#c9d1d9"/>
+        <text x="5" y="4.5" text-anchor="middle" class="mono" font-size="13" fill="#e6edf3">Three.js</text>
+      </g>
+    </g>
+    <g transform="translate(839.1 96.0)">
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="55s" repeatCount="indefinite"/>
+        <rect x="-37.5" y="-14" width="75" height="28" rx="14" fill="#0d1117" stroke="#2496ed" stroke-opacity="0.6"/>
+        <circle cx="-24.5" cy="0" r="3.5" fill="#2496ed"/>
+        <text x="5" y="4.5" text-anchor="middle" class="mono" font-size="13" fill="#e6edf3">Docker</text>
+      </g>
     </g>
   </g>
+  <circle cx="950" cy="160" r="78" fill="none" stroke="#30363d" stroke-dasharray="3 7"/>
+  <g>
+    <animateTransform attributeName="transform" type="rotate" from="0 950 160" to="360 950 160" dur="30s" repeatCount="indefinite"/>
+    <g transform="translate(950.0 82.0)">
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="-360" dur="30s" repeatCount="indefinite"/>
+        <rect x="-33.5" y="-14" width="67" height="28" rx="14" fill="#0d1117" stroke="#61dafb" stroke-opacity="0.6"/>
+        <circle cx="-20.5" cy="0" r="3.5" fill="#61dafb"/>
+        <text x="5" y="4.5" text-anchor="middle" class="mono" font-size="13" fill="#e6edf3">React</text>
+      </g>
+    </g>
+    <g transform="translate(1017.5 199.0)">
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="-360" dur="30s" repeatCount="indefinite"/>
+        <rect x="-41.5" y="-14" width="83" height="28" rx="14" fill="#0d1117" stroke="#3fb950" stroke-opacity="0.6"/>
+        <circle cx="-28.5" cy="0" r="3.5" fill="#3fb950"/>
+        <text x="5" y="4.5" text-anchor="middle" class="mono" font-size="13" fill="#e6edf3">Node.js</text>
+      </g>
+    </g>
+    <g transform="translate(882.5 199.0)">
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="-360" dur="30s" repeatCount="indefinite"/>
+        <rect x="-54.0" y="-14" width="108" height="28" rx="14" fill="#0d1117" stroke="#58a6ff" stroke-opacity="0.6"/>
+        <circle cx="-41.0" cy="0" r="3.5" fill="#58a6ff"/>
+        <text x="5" y="4.5" text-anchor="middle" class="mono" font-size="13" fill="#e6edf3">TypeScript</text>
+      </g>
+    </g>
+  </g>
+  <circle class="pulse" cx="950" cy="160" r="62" fill="url(#coreGlow)"/>
+  <circle cx="950" cy="160" r="40" fill="#0d1117" stroke="url(#coreRing)" stroke-width="2"/>
+  <text x="950" y="171" text-anchor="middle" class="sans" font-size="30" font-weight="700" fill="url(#nameGrad)" letter-spacing="1">CS</text>
 </svg>
