@@ -1,39 +1,47 @@
-<img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=Chaitanya-Dev26.Chaitanya-Dev26" />
-
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=32&pause=1200&color=61DAFB&center=true&vCenter=true&width=800&height=90&lines=Hi%2C+I'm+Chaitanya+Shirsat+👋;Frontend+%26+MERN+Stack+Developer">
+  <img src="assets/header.svg" width="100%" alt="Chaitanya Shirsat, Full-Stack Developer" />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/chaitanyashirsat-dev" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=0A66C2"/></a>
-  <a href="https://www.instagram.com/chaitanya_shirsat__/" target="_blank"><img src="https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=E4405F"/></a>
-  <a href="https://open.spotify.com/user/aoxbsyv0b5sqxded43me6dws2" target="_blank"><img src="https://img.shields.io/badge/Spotify-%23000000.svg?style=for-the-badge&logo=spotify&logoColor=#23d660&backgroundColor=white"/></a>
+  <a href="https://chaitanya-shirsat.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/chaitanyashirsat-dev"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
 
-#### 👺 about me
+<p align="center">
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=Chaitanya-Dev26.Chaitanya-Dev26&left_text=Profile%20views&left_color=%23161b22&right_color=%2358d5f5" alt="Profile views" />
+  &nbsp;&nbsp;
+  <a href="https://github.com/Chaitanya-Dev26?tab=followers"><img src="https://img.shields.io/github/followers/Chaitanya-Dev26?style=flat&label=Followers&labelColor=161b22&color=58a6ff" alt="Followers" /></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/Chaitanya-Dev26?tab=repositories&sort=stargazers"><img src="https://img.shields.io/github/stars/Chaitanya-Dev26?style=flat&label=Stars&labelColor=161b22&color=a371f7&affiliations=OWNER" alt="Stars" /></a>
+</p>
 
-- frontend-focused dev, curious by default
-- obsessed with **modern UI**, clean systems & how things *actually* work
-- exploring **MERN**, scalability & good frontend architecture
-- Tries hard to ensure things **don’t break in production (or at least not on the first click)** 😄
-- loves football, anime & overthinking small UI details
+## About
 
-#### 💻 projects 
+I build web applications end to end, from polished, animated interfaces to backend systems designed to keep working when things fail. I care about clean architecture, the small UI details most people skip, and understanding how systems actually behave in production.
 
-- **Examlytics** – AI-powered online exam proctoring platform  
-  *(Full-stack system with real-time webcam streaming, screen recording, and automated cheat detection. Includes live admin dashboard and post-exam violation review | React, Node.js, Supabase, WebRTC)*
-- **InSafe Digital Shield** – Smart safety platform for emergencies and community support  
-  *(SOS alerts, live tracking, medical assistance, lost & found system, admin monitoring | React, TypeScript, Node.js, MongoDB, Firebase)*
+- **Building:** [EliteXP](https://elite-xp.vercel.app), a gamified campus platform where students win rewards in live quiz battles, and TaskFlow, a background job system that survives crashes, data loss and failover
+- **Exploring:** distributed systems, queues and observability
+- **Crafting:** motion-heavy interfaces with GSAP and Three.js
 
-More projects available in my repositories 👇
+## Featured Projects
 
----
+<p align="center">
+  <a href="https://github.com/Chaitanya-Dev26/taskflow"><img src="assets/card-taskflow.svg" width="49%" alt="TaskFlow" /></a>
+  <a href="https://github.com/Chaitanya-Dev26/Examlytics"><img src="assets/card-examlytics.svg" width="49%" alt="Examlytics" /></a>
+  <a href="https://elite-xp.vercel.app"><img src="assets/card-elitexp.svg" width="49%" alt="EliteXP" /></a>
+  <a href="https://chaitanya-shirsat.vercel.app"><img src="assets/card-portfolio.svg" width="49%" alt="3D Portfolio" /></a>
+</p>
 
-#### 🛠️ Things I Break (and Fix)
+<p align="center">
+  <sub>Live: <a href="https://elite-xp.vercel.app">EliteXP</a> · <a href="https://examlyticmain.netlify.app">Examlytics demo</a> · <a href="https://chaitanya-shirsat.vercel.app">3D Portfolio</a> · More in my <a href="https://github.com/Chaitanya-Dev26?tab=repositories">repositories</a></sub>
+</p>
+
+## Tech Stack
 
 <p align="left">
-  <img 
-    src="https://skillicons.dev/icons?i=html,css,js,ts,python,cpp,tailwind,wordpress,react,nextjs,vite,nodejs,express,mysql,mongodb,firebase,vercel,netlify,vscode,git,github,&perline=13" 
-    style="width:90%;" 
+  <img
+    src="https://skillicons.dev/icons?i=ts,js,python,react,nextjs,tailwind,threejs,vite,nodejs,express,graphql,postgres,redis,mongodb,supabase,firebase,docker,grafana,vercel,git,github&perline=13"
+    style="width:90%;"
+    alt="TypeScript, JavaScript, Python, React, Next.js, Tailwind CSS, Three.js, Vite, Node.js, Express, GraphQL, PostgreSQL, Redis, MongoDB, Supabase, Firebase, Docker, Grafana, Vercel, Git, GitHub"
   />
 </p>
