@@ -1,42 +1,30 @@
-<img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=Chaitanya-Dev26.Chaitanya-Dev26" />
+# Chaitanya Shirsat
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=32&pause=1200&color=61DAFB&center=true&vCenter=true&width=800&height=90&lines=Hi%2C+I'm+Chaitanya+Shirsat+👋;Full-Stack+Developer;Frontend+at+heart%2C+backend+by+curiosity">
-</p>
+**Full-Stack Developer** · React · Node.js · TypeScript
 
-<p align="center">
-  <a href="https://chaitanya-shirsat.vercel.app" target="_blank"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/chaitanyashirsat-dev" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=0A66C2"/></a>
-  <a href="https://www.instagram.com/chaitanya_shirsat__/" target="_blank"><img src="https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=E4405F"/></a>
-  <a href="https://open.spotify.com/user/aoxbsyv0b5sqxded43me6dws2" target="_blank"><img src="https://img.shields.io/badge/Spotify-000000?style=for-the-badge&logo=spotify&logoColor=1DB954"/></a>
-</p>
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white)](https://chaitanya-shirsat.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chaitanyashirsat-dev)
 
-#### 👺 about me
+I build web applications end to end, from polished, responsive interfaces to backend systems designed to keep working when things fail. I care about clean architecture, good UI detail, and understanding how systems actually behave in production.
 
-- full-stack dev who started on the frontend and kept asking *"ok but what happens on the server?"*
-- obsessed with **modern UI**, clean systems & how things *actually* work
-- lately: **distributed systems**, background jobs, and making things survive failure
-- tries hard to ensure things **don't break in production (or at least not on the first click)** 😄
-- loves football, anime & overthinking small UI details
+Currently focused on distributed systems and reliable background processing.
 
-#### 💻 projects
+## Featured Projects
 
-- **[TaskFlow](https://github.com/Chaitanya-Dev26/taskflow)**: fault-tolerant background job system, a small, inspectable Sidekiq/Celery
-  *(Designed so no job is ever lost: survives `kill -9` on workers, a full Redis wipe, and coordinator failover, each tested end to end. Transactional outbox, leader election via Postgres advisory locks, idempotent submits, Grafana metrics | Node.js, TypeScript, Python, PostgreSQL, Redis, Next.js, Docker)*
-- **[Examlytics](https://github.com/Chaitanya-Dev26/Examlytics)**: AI-powered online exam proctoring platform · [live demo](https://examlyticmain.netlify.app)
-  *(Real-time webcam streaming, automatic screen recording, and automated cheat detection, with a live admin dashboard and post-exam violation review | React, Node.js, Supabase, WebRTC)*
-- **[InSafe Digital Shield](https://github.com/Chaitanya-Dev26/InSafe)**: smart safety platform for emergencies and community support
-  *(SOS alerts, live tracking, medical assistance, lost & found, admin monitoring | React, TypeScript, Node.js, MongoDB, Firebase)*
+| Project | Description | Stack | Links |
+|---|---|---|---|
+| **TaskFlow** | Fault-tolerant background job system. Guarantees no job is lost through worker crashes, a full Redis wipe, or coordinator failover, each verified by end-to-end tests. Uses a transactional outbox, Postgres advisory-lock leader election, and idempotent submits. | Node.js, TypeScript, Python, PostgreSQL, Redis, Next.js, Docker | [Code](https://github.com/Chaitanya-Dev26/taskflow) |
+| **Examlytics** | AI-powered online exam proctoring with live webcam streaming, automatic screen recording, cheat detection, and an admin dashboard for reviewing violations. | React, Node.js, Supabase, WebRTC | [Code](https://github.com/Chaitanya-Dev26/Examlytics) · [Demo](https://examlyticmain.netlify.app) |
+| **InSafe** | Campus safety platform with one-tap SOS alerts, real-time location tracking, medical assistance, lost & found, and admin monitoring. | React, TypeScript, Node.js, MongoDB, Firebase | [Code](https://github.com/Chaitanya-Dev26/InSafe) |
 
-More projects in my [repositories](https://github.com/Chaitanya-Dev26?tab=repositories) 👇
+More work in my [repositories](https://github.com/Chaitanya-Dev26?tab=repositories).
 
----
+## Tech
 
-#### 🛠️ Things I Break (and Fix)
-
-<p align="left">
-  <img
-    src="https://skillicons.dev/icons?i=js,ts,python,react,nextjs,vite,tailwind,html,css,nodejs,express,graphql,postgres,redis,mongodb,mysql,firebase,supabase,docker,grafana,git,github,vercel,vscode&perline=12"
-    style="width:90%;"
-  />
-</p>
+| | |
+|---|---|
+| **Languages** | TypeScript, JavaScript, Python |
+| **Frontend** | React, Next.js, Tailwind CSS, GSAP |
+| **Backend** | Node.js, Express, GraphQL |
+| **Data** | PostgreSQL, Redis, MongoDB, Supabase, Firebase |
+| **Infrastructure** | Docker, Grafana, Vercel, Git |
