@@ -1,39 +1,25 @@
-<img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=Chaitanya-Dev26.Chaitanya-Dev26" />
+<a href="https://chaitanya-shirsat.vercel.app"><img src="assets/hero.svg" width="100%" alt="Chaitanya Shirsat, creative developer and designer. I design interfaces that feel right, and build systems that hold up. Enter portfolio." /></a>
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=32&pause=1200&color=61DAFB&center=true&vCenter=true&width=800&height=90&lines=Hi%2C+I'm+Chaitanya+Shirsat+👋;Frontend+%26+MERN+Stack+Developer">
+<br />
+
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/work-dark.svg" />
+  <img src="assets/work-light.svg" width="100%" alt="Selected work, 2025 to 2026" />
+</picture>
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/chaitanyashirsat-dev" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=0A66C2"/></a>
-  <a href="https://www.instagram.com/chaitanya_shirsat__/" target="_blank"><img src="https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=E4405F"/></a>
-  <a href="https://open.spotify.com/user/aoxbsyv0b5sqxded43me6dws2" target="_blank"><img src="https://img.shields.io/badge/Spotify-%23000000.svg?style=for-the-badge&logo=spotify&logoColor=#23d660&backgroundColor=white"/></a>
+<p><a href="https://github.com/Chaitanya-Dev26/taskflow"><img src="assets/row-taskflow.svg" width="100%" alt="01 TaskFlow: a job queue where no job is ever lost. Node.js, TypeScript, Python, PostgreSQL, Redis, Docker. In development." /></a><br /><a href="https://examlyticmain.netlify.app"><img src="assets/row-examlytics.svg" width="100%" alt="02 Examlytics: remote exam proctoring with live webcam streaming, screen recording and AI cheat detection. React, Node.js, Supabase, WebRTC. Live demo." /></a><br /><a href="https://github.com/Chaitanya-Dev26/InSafe"><img src="assets/row-insafe.svg" width="100%" alt="03 InSafe: campus safety platform with one-tap SOS and live location. React, TypeScript, Express, MongoDB, Firebase." /></a><br /><a href="https://chaitanya-shirsat.vercel.app"><img src="assets/row-portfolio.svg" width="100%" alt="04 Portfolio: a 3D personal site with scroll-driven motion and sound. Next.js, Three.js, GSAP. Live." /></a></p>
+
+<br />
+
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/toolkit-dark.svg" />
+  <img src="assets/toolkit-light.svg" width="100%" alt="Toolkit. Interface: React, Next.js, TypeScript, Tailwind CSS, GSAP, Three.js. Systems: Node.js, Express, GraphQL, Python. Data: PostgreSQL, Redis, MongoDB, Supabase, Firebase. Shipping: Docker, Grafana, Vercel, Git." />
+</picture>
 </p>
 
-#### 👺 about me
+<br />
 
-- frontend-focused dev, curious by default
-- obsessed with **modern UI**, clean systems & how things *actually* work
-- exploring **MERN**, scalability & good frontend architecture
-- Tries hard to ensure things **don’t break in production (or at least not on the first click)** 😄
-- loves football, anime & overthinking small UI details
-
-#### 💻 projects 
-
-- **Examlytics** – AI-powered online exam proctoring platform  
-  *(Full-stack system with real-time webcam streaming, screen recording, and automated cheat detection. Includes live admin dashboard and post-exam violation review | React, Node.js, Supabase, WebRTC)*
-- **InSafe Digital Shield** – Smart safety platform for emergencies and community support  
-  *(SOS alerts, live tracking, medical assistance, lost & found system, admin monitoring | React, TypeScript, Node.js, MongoDB, Firebase)*
-
-More projects available in my repositories 👇
-
----
-
-#### 🛠️ Things I Break (and Fix)
-
-<p align="left">
-  <img 
-    src="https://skillicons.dev/icons?i=html,css,js,ts,python,cpp,tailwind,wordpress,react,nextjs,vite,nodejs,express,mysql,mongodb,firebase,vercel,netlify,vscode,git,github,&perline=13" 
-    style="width:90%;" 
-  />
-</p>
+<a href="https://www.linkedin.com/in/chaitanyashirsat-dev"><img src="assets/footer.svg" width="100%" alt="Let's make something good together. Say hello on LinkedIn." /></a>
