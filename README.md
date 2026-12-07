@@ -9,7 +9,7 @@
 </picture>
 </p>
 
-<p><a href="https://github.com/Chaitanya-Dev26/taskflow"><img src="assets/card-taskflow.svg" width="50%" alt="01 TaskFlow: where no job gets lost. Node.js, Python, Postgres, Redis." /></a><a href="https://examlyticmain.netlify.app"><img src="assets/card-examlytics.svg" width="50%" alt="02 Examlytics: fair exams, watched closely. React, Supabase, WebRTC." /></a><a href="https://github.com/Chaitanya-Dev26/InSafe"><img src="assets/card-insafe.svg" width="50%" alt="03 InSafe: help, one tap away. React, TypeScript, MongoDB." /></a><a href="https://chaitanya-shirsat.vercel.app"><img src="assets/card-portfolio.svg" width="50%" alt="04 Portfolio: a website you step into. Next.js, Three.js, GSAP." /></a></p>
+<p><a href="https://github.com/Chaitanya-Dev26/taskflow"><img src="assets/row-taskflow.svg" width="100%" alt="01 TaskFlow: a job queue where no job is ever lost. Node.js, TypeScript, Python, PostgreSQL, Redis, Docker. In development." /></a><br /><a href="https://examlyticmain.netlify.app"><img src="assets/row-examlytics.svg" width="100%" alt="02 Examlytics: remote exam proctoring with live webcam streaming, screen recording and AI cheat detection. React, Node.js, Supabase, WebRTC. Live demo." /></a><br /><a href="https://github.com/Chaitanya-Dev26/InSafe"><img src="assets/row-insafe.svg" width="100%" alt="03 InSafe: campus safety platform with one-tap SOS and live location. React, TypeScript, Express, MongoDB, Firebase." /></a><br /><a href="https://chaitanya-shirsat.vercel.app"><img src="assets/row-portfolio.svg" width="100%" alt="04 Portfolio: a 3D personal site with scroll-driven motion and sound. Next.js, Three.js, GSAP. Live." /></a></p>
 
 <br />
 
