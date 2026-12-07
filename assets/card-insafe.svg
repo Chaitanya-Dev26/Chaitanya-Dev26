@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 290" width="600" height="290" role="img" aria-label="InSafe">
+  <defs>
+    <radialGradient id="g" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#f778ba" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#f778ba" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="c"><rect width="600" height="290" rx="16"/></clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    </style>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="600" height="290" fill="#0d1117"/>
+    <circle cx="560" cy="20" r="220" fill="url(#g)"/>
+    <rect width="600" height="4" fill="#f778ba"/>
+  </g>
+  <rect x="0.5" y="0.5" width="599" height="289" rx="16" fill="none" stroke="#30363d"/>
+  <text x="40" y="54" class="mono" font-size="14" font-weight="600" letter-spacing="1.5" fill="#f778ba">FULL-STACK · SAFETY</text>
+  <text x="556" y="58" text-anchor="end" class="sans" font-size="24" fill="#8b949e">↗</text>
+  <text x="40" y="100" class="sans" font-size="34" font-weight="700" fill="#e6edf3">InSafe</text>
+  <text y="140" class="sans" font-size="18" fill="#8b949e">
+    <tspan x="40" dy="0">Campus safety platform with one-tap SOS alerts,</tspan>
+    <tspan x="40" dy="27">real-time location tracking, medical help, lost &amp;</tspan>
+    <tspan x="40" dy="27">found and an admin monitoring dashboard.</tspan>
+  </text>
+  <rect x="40" y="226" width="69" height="32" rx="16" fill="#f778ba" fill-opacity="0.12" stroke="#f778ba" stroke-opacity="0.45"/>
+  <text x="74.5" y="247" text-anchor="middle" class="mono" font-size="14" fill="#c9d1d9">React</text>
+  <rect x="119" y="226" width="112" height="32" rx="16" fill="#f778ba" fill-opacity="0.12" stroke="#f778ba" stroke-opacity="0.45"/>
+  <text x="175.0" y="247" text-anchor="middle" class="mono" font-size="14" fill="#c9d1d9">TypeScript</text>
+  <rect x="241" y="226" width="86" height="32" rx="16" fill="#f778ba" fill-opacity="0.12" stroke="#f778ba" stroke-opacity="0.45"/>
+  <text x="284.0" y="247" text-anchor="middle" class="mono" font-size="14" fill="#c9d1d9">MongoDB</text>
+  <rect x="337" y="226" width="95" height="32" rx="16" fill="#f778ba" fill-opacity="0.12" stroke="#f778ba" stroke-opacity="0.45"/>
+  <text x="384.5" y="247" text-anchor="middle" class="mono" font-size="14" fill="#c9d1d9">Firebase</text>
+</svg>
