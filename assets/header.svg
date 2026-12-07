@@ -53,87 +53,59 @@
   <text x="64" y="252" class="sans" font-size="18" fill="#8b949e">Interfaces that feel right. Systems that don’t fall over.</text>
 
   <!-- right: tech orbit -->
-  <circle cx="950" cy="160" r="128" fill="none" stroke="#30363d" stroke-dasharray="3 7"/>
+  <ellipse cx="930" cy="160" rx="190" ry="118" fill="none" stroke="#30363d" stroke-dasharray="3 7"/>
+  <ellipse cx="930" cy="160" rx="108" ry="66" fill="none" stroke="#30363d" stroke-opacity="0.7" stroke-dasharray="2 6"/>
+  <circle r="3" fill="#58d5f5"><animateMotion dur="9s" repeatCount="indefinite" path="M 1038 160 A 108 66 0 1 0 822 160 A 108 66 0 1 0 1038 160 Z"/></circle>
+  <circle r="2.5" fill="#a371f7"><animateMotion dur="9s" begin="-4.5s" repeatCount="indefinite" path="M 1038 160 A 108 66 0 1 0 822 160 A 108 66 0 1 0 1038 160 Z"/></circle>
   <g>
-    <animateTransform attributeName="transform" type="rotate" from="0 950 160" to="-360 950 160" dur="55s" repeatCount="indefinite"/>
-    <g transform="translate(950.0 32.0)">
-      <g>
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="55s" repeatCount="indefinite"/>
-        <rect x="-41.5" y="-14" width="83" height="28" rx="14" fill="#0d1117" stroke="#e6edf3" stroke-opacity="0.6"/>
-        <circle cx="-28.5" cy="0" r="3.5" fill="#e6edf3"/>
-        <text x="5" y="4.5" text-anchor="middle" class="mono" font-size="13" fill="#e6edf3">Next.js</text>
-      </g>
-    </g>
-    <g transform="translate(1060.9 96.0)">
-      <g>
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="55s" repeatCount="indefinite"/>
-        <rect x="-37.5" y="-14" width="75" height="28" rx="14" fill="#0d1117" stroke="#ffd43b" stroke-opacity="0.6"/>
-        <circle cx="-24.5" cy="0" r="3.5" fill="#ffd43b"/>
-        <text x="5" y="4.5" text-anchor="middle" class="mono" font-size="13" fill="#e6edf3">Python</text>
-      </g>
-    </g>
-    <g transform="translate(1060.9 224.0)">
-      <g>
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="55s" repeatCount="indefinite"/>
-        <rect x="-54.0" y="-14" width="108" height="28" rx="14" fill="#0d1117" stroke="#79c0ff" stroke-opacity="0.6"/>
-        <circle cx="-41.0" cy="0" r="3.5" fill="#79c0ff"/>
-        <text x="5" y="4.5" text-anchor="middle" class="mono" font-size="13" fill="#e6edf3">PostgreSQL</text>
-      </g>
-    </g>
-    <g transform="translate(950.0 288.0)">
-      <g>
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="55s" repeatCount="indefinite"/>
-        <rect x="-33.5" y="-14" width="67" height="28" rx="14" fill="#0d1117" stroke="#ff6b5f" stroke-opacity="0.6"/>
-        <circle cx="-20.5" cy="0" r="3.5" fill="#ff6b5f"/>
-        <text x="5" y="4.5" text-anchor="middle" class="mono" font-size="13" fill="#e6edf3">Redis</text>
-      </g>
-    </g>
-    <g transform="translate(839.1 224.0)">
-      <g>
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="55s" repeatCount="indefinite"/>
-        <rect x="-46.0" y="-14" width="92" height="28" rx="14" fill="#0d1117" stroke="#c9d1d9" stroke-opacity="0.6"/>
-        <circle cx="-33.0" cy="0" r="3.5" fill="#c9d1d9"/>
-        <text x="5" y="4.5" text-anchor="middle" class="mono" font-size="13" fill="#e6edf3">Three.js</text>
-      </g>
-    </g>
-    <g transform="translate(839.1 96.0)">
-      <g>
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="55s" repeatCount="indefinite"/>
-        <rect x="-37.5" y="-14" width="75" height="28" rx="14" fill="#0d1117" stroke="#2496ed" stroke-opacity="0.6"/>
-        <circle cx="-24.5" cy="0" r="3.5" fill="#2496ed"/>
-        <text x="5" y="4.5" text-anchor="middle" class="mono" font-size="13" fill="#e6edf3">Docker</text>
-      </g>
-    </g>
+    <animateMotion dur="48s" begin="-0s" repeatCount="indefinite" path="M 1120 160 A 190 118 0 1 1 740 160 A 190 118 0 1 1 1120 160 Z"/>
+    <rect x="-34.5" y="-14" width="69" height="28" rx="14" fill="#0d1117" stroke="#61dafb" stroke-opacity="0.6"/>
+    <circle cx="-21.5" cy="0" r="3.5" fill="#61dafb"/>
+    <text x="6" y="4.5" text-anchor="middle" class="mono" font-size="12.5" fill="#e6edf3">React</text>
   </g>
-  <circle cx="950" cy="160" r="78" fill="none" stroke="#30363d" stroke-dasharray="3 7"/>
   <g>
-    <animateTransform attributeName="transform" type="rotate" from="0 950 160" to="360 950 160" dur="30s" repeatCount="indefinite"/>
-    <g transform="translate(950.0 82.0)">
-      <g>
-        <animateTransform attributeName="transform" type="rotate" from="0" to="-360" dur="30s" repeatCount="indefinite"/>
-        <rect x="-33.5" y="-14" width="67" height="28" rx="14" fill="#0d1117" stroke="#61dafb" stroke-opacity="0.6"/>
-        <circle cx="-20.5" cy="0" r="3.5" fill="#61dafb"/>
-        <text x="5" y="4.5" text-anchor="middle" class="mono" font-size="13" fill="#e6edf3">React</text>
-      </g>
-    </g>
-    <g transform="translate(1017.5 199.0)">
-      <g>
-        <animateTransform attributeName="transform" type="rotate" from="0" to="-360" dur="30s" repeatCount="indefinite"/>
-        <rect x="-41.5" y="-14" width="83" height="28" rx="14" fill="#0d1117" stroke="#3fb950" stroke-opacity="0.6"/>
-        <circle cx="-28.5" cy="0" r="3.5" fill="#3fb950"/>
-        <text x="5" y="4.5" text-anchor="middle" class="mono" font-size="13" fill="#e6edf3">Node.js</text>
-      </g>
-    </g>
-    <g transform="translate(882.5 199.0)">
-      <g>
-        <animateTransform attributeName="transform" type="rotate" from="0" to="-360" dur="30s" repeatCount="indefinite"/>
-        <rect x="-54.0" y="-14" width="108" height="28" rx="14" fill="#0d1117" stroke="#58a6ff" stroke-opacity="0.6"/>
-        <circle cx="-41.0" cy="0" r="3.5" fill="#58a6ff"/>
-        <text x="5" y="4.5" text-anchor="middle" class="mono" font-size="13" fill="#e6edf3">TypeScript</text>
-      </g>
-    </g>
+    <animateMotion dur="48s" begin="-6s" repeatCount="indefinite" path="M 1120 160 A 190 118 0 1 1 740 160 A 190 118 0 1 1 1120 160 Z"/>
+    <rect x="-42.5" y="-14" width="85" height="28" rx="14" fill="#0d1117" stroke="#e6edf3" stroke-opacity="0.6"/>
+    <circle cx="-29.5" cy="0" r="3.5" fill="#e6edf3"/>
+    <text x="6" y="4.5" text-anchor="middle" class="mono" font-size="12.5" fill="#e6edf3">Next.js</text>
   </g>
-  <circle class="pulse" cx="950" cy="160" r="62" fill="url(#coreGlow)"/>
-  <circle cx="950" cy="160" r="40" fill="#0d1117" stroke="url(#coreRing)" stroke-width="2"/>
-  <text x="950" y="171" text-anchor="middle" class="sans" font-size="30" font-weight="700" fill="url(#nameGrad)" letter-spacing="1">CS</text>
+  <g>
+    <animateMotion dur="48s" begin="-12s" repeatCount="indefinite" path="M 1120 160 A 190 118 0 1 1 740 160 A 190 118 0 1 1 1120 160 Z"/>
+    <rect x="-54.0" y="-14" width="108" height="28" rx="14" fill="#0d1117" stroke="#58a6ff" stroke-opacity="0.6"/>
+    <circle cx="-41.0" cy="0" r="3.5" fill="#58a6ff"/>
+    <text x="6" y="4.5" text-anchor="middle" class="mono" font-size="12.5" fill="#e6edf3">TypeScript</text>
+  </g>
+  <g>
+    <animateMotion dur="48s" begin="-18s" repeatCount="indefinite" path="M 1120 160 A 190 118 0 1 1 740 160 A 190 118 0 1 1 1120 160 Z"/>
+    <rect x="-42.5" y="-14" width="85" height="28" rx="14" fill="#0d1117" stroke="#3fb950" stroke-opacity="0.6"/>
+    <circle cx="-29.5" cy="0" r="3.5" fill="#3fb950"/>
+    <text x="6" y="4.5" text-anchor="middle" class="mono" font-size="12.5" fill="#e6edf3">Node.js</text>
+  </g>
+  <g>
+    <animateMotion dur="48s" begin="-24s" repeatCount="indefinite" path="M 1120 160 A 190 118 0 1 1 740 160 A 190 118 0 1 1 1120 160 Z"/>
+    <rect x="-38.5" y="-14" width="77" height="28" rx="14" fill="#0d1117" stroke="#ffd43b" stroke-opacity="0.6"/>
+    <circle cx="-25.5" cy="0" r="3.5" fill="#ffd43b"/>
+    <text x="6" y="4.5" text-anchor="middle" class="mono" font-size="12.5" fill="#e6edf3">Python</text>
+  </g>
+  <g>
+    <animateMotion dur="48s" begin="-30s" repeatCount="indefinite" path="M 1120 160 A 190 118 0 1 1 740 160 A 190 118 0 1 1 1120 160 Z"/>
+    <rect x="-54.0" y="-14" width="108" height="28" rx="14" fill="#0d1117" stroke="#79c0ff" stroke-opacity="0.6"/>
+    <circle cx="-41.0" cy="0" r="3.5" fill="#79c0ff"/>
+    <text x="6" y="4.5" text-anchor="middle" class="mono" font-size="12.5" fill="#e6edf3">PostgreSQL</text>
+  </g>
+  <g>
+    <animateMotion dur="48s" begin="-36s" repeatCount="indefinite" path="M 1120 160 A 190 118 0 1 1 740 160 A 190 118 0 1 1 1120 160 Z"/>
+    <rect x="-34.5" y="-14" width="69" height="28" rx="14" fill="#0d1117" stroke="#ff6b5f" stroke-opacity="0.6"/>
+    <circle cx="-21.5" cy="0" r="3.5" fill="#ff6b5f"/>
+    <text x="6" y="4.5" text-anchor="middle" class="mono" font-size="12.5" fill="#e6edf3">Redis</text>
+  </g>
+  <g>
+    <animateMotion dur="48s" begin="-42s" repeatCount="indefinite" path="M 1120 160 A 190 118 0 1 1 740 160 A 190 118 0 1 1 1120 160 Z"/>
+    <rect x="-46.0" y="-14" width="92" height="28" rx="14" fill="#0d1117" stroke="#c9d1d9" stroke-opacity="0.6"/>
+    <circle cx="-33.0" cy="0" r="3.5" fill="#c9d1d9"/>
+    <text x="6" y="4.5" text-anchor="middle" class="mono" font-size="12.5" fill="#e6edf3">Three.js</text>
+  </g>
+  <circle class="pulse" cx="930" cy="160" r="62" fill="url(#coreGlow)"/>
+  <circle cx="930" cy="160" r="40" fill="#0d1117" stroke="url(#coreRing)" stroke-width="2"/>
+  <text x="930" y="171" text-anchor="middle" class="sans" font-size="30" font-weight="700" fill="url(#nameGrad)" letter-spacing="1">CS</text>
 </svg>
