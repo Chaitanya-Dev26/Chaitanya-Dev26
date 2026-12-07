@@ -52,3 +52,11 @@ I build web applications end to end, from polished, animated interfaces to backe
     <td><img src="https://skillicons.dev/icons?i=docker,grafana,vercel,git,github" height="40" alt="Docker, Grafana, Vercel, Git, GitHub" /></td>
   </tr>
 </table>
+
+## Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Chaitanya-Dev26/Chaitanya-Dev26/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Chaitanya-Dev26/Chaitanya-Dev26/output/github-snake.svg" />
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Chaitanya-Dev26/Chaitanya-Dev26/output/github-snake-dark.svg" width="100%" />
+</picture>
