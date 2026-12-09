@@ -19,7 +19,7 @@
 
 I build web applications end to end, from polished, animated interfaces to backend systems designed to keep working when things fail. I care about clean architecture, the small UI details most people skip, and understanding how systems actually behave in production.
 
-- **Building:** [EliteXP](https://elite-xp.vercel.app), a gamified campus platform where students win rewards in live quiz battles, and TaskFlow, a background job system that survives crashes, data loss and failover
+- **Building:** [EliteXP](https://elite-xp.vercel.app), a gamified campus platform where students win rewards in live quiz battles, and [TaskFlow](https://github.com/AnshumanAtrey/EliteXP), a background job system that survives crashes, data loss and failover
 - **Exploring:** distributed systems, queues and observability
 - **Crafting:** motion-heavy interfaces with GSAP and Three.js
 
