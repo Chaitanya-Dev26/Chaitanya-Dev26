@@ -25,10 +25,10 @@ I build web applications end to end, from polished, animated interfaces to backe
 
 ## Open Source
 
-<!-- merged:total -->23<!-- /merged --> merged pull requests in two AI agent projects. I find the bug, write a failing test, fix it and go through review:
+<!-- merged:total -->26<!-- /merged --> merged pull requests in two AI agent projects. I find the bug, write a failing test, fix it and go through review:
 
-- **[Dreamshift](https://github.com/dreamshiftdev/dreamshift/pulls?q=is%3Apr+author%3AChaitanya-Dev26+is%3Amerged): <!-- merged:dreamshiftdev/dreamshift -->19<!-- /merged --> merged.** Fixes for reading email in any language, files on Slack and Discord, and usage counting. Example: ["stop" sent from Outlook is a command again](https://github.com/dreamshiftdev/dreamshift/pull/6991)
-- **[Rakazo](https://github.com/elie222/rakazo/pulls?q=is%3Apr+author%3AChaitanya-Dev26+is%3Amerged): <!-- merged:elie222/rakazo -->4<!-- /merged --> merged.** Fixes for tool schemas and cancelled runs. Example: [stop computer pauses once the run is cancelled](https://github.com/elie222/rakazo/pull/10111)
+- **[Dreamshift](https://github.com/dreamshiftdev/dreamshift/pulls?q=is%3Apr+author%3AChaitanya-Dev26+is%3Amerged): <!-- merged:dreamshiftdev/dreamshift -->20<!-- /merged --> merged.** Fixes for reading email in any language, files on Slack and Discord, and usage counting. Example: ["stop" sent from Outlook is a command again](https://github.com/dreamshiftdev/dreamshift/pull/6991)
+- **[Rakazo](https://github.com/elie222/rakazo/pulls?q=is%3Apr+author%3AChaitanya-Dev26+is%3Amerged): <!-- merged:elie222/rakazo -->6<!-- /merged --> merged.** Fixes for tool schemas and cancelled runs. Example: [stop computer pauses once the run is cancelled](https://github.com/elie222/rakazo/pull/10111)
 
 ## Featured Projects
 
